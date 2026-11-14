@@ -18,5 +18,8 @@ Thumbs.db
 .idea/
 .vscode/
 
+# Local agent instructions: keep out of the public Pages repo
+AGENTS.md
+
 # Local-only files (uncomment if you want to keep these untracked)
 # drafts/

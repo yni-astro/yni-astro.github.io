@@ -98,7 +98,7 @@ Open <http://127.0.0.1:4000> in your browser. The site auto-reloads as you edit.
 
 - Adding a paper (or restoring the hidden Talks/News): see `README.md`.
 - Going public at `https://yni-astro.github.io`: see `PUBLISH.md`.
-- `profilephoto.jpg` at the repo root is kept as the full-resolution master of
+- `profilephoto.png` at the repo root is kept as the full-resolution master of
   your avatar (the site serves an optimized copy at `assets/images/profile.jpg`).
   The earlier root duplicates of the CV PDF and hero image were removed; their
   full-res copies live under `assets/`.

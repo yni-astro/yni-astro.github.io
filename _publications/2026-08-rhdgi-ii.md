@@ -2,9 +2,9 @@
 title: "Radiation Hydrodynamics of Self-gravitating Protoplanetary Disks II. Accretion, Migration, Spin, and Internal Structure of GI Fragments"
 authors: "**Y. Ni**, H. Deng, X. Bai"
 authors_full: "**Yang Ni**, Hongping Deng, Xue-Ning Bai"
-journal: "To be submitted"
+journal: "Submitted to ApJ"
 year: 2026
-date: 2026-08-11                     # to-be-submitted; sorts to the top of the first-author list
+date: 2026-08-11
 is_first_author: true
 is_highlight: true                   # feature on the Research page
 arxiv_link: "https://arxiv.org/abs/2609.37984"

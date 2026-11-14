@@ -6,6 +6,7 @@ permalink: /talks/
 published: false   # hidden for now — flip to true (and re-add a nav link / section) to restore
 ---
 
+{% comment %} A talk with title: "" (title not known yet) shows its event as the heading. {% endcomment %}
 {% assign sorted = site.talks | sort: "date" | reverse %}
 {% assign by_year = sorted | group_by_exp: "t", "t.date | date: '%Y'" %}
 
@@ -18,10 +19,10 @@ published: false   # hidden for now — flip to true (and re-add a nav link / se
         <div>
           <h3 class="timeline-item__title">
             {% if talk.kind %}<span class="timeline-item__type">{{ talk.kind }}</span>{% endif %}
-            {{ talk.title }}
+            {{ talk.title | default: talk.event }}
           </h3>
           <div class="timeline-item__meta">
-            {{ talk.event }}{% if talk.location %} · {{ talk.location }}{% endif %}
+            {% if talk.title and talk.title != "" %}{{ talk.event }}{% if talk.location %} · {% endif %}{% endif %}{{ talk.location }}
             {% if talk.host %}<br><span style="color: var(--text-faint);">Host: {{ talk.host }}</span>{% endif %}
           </div>
         </div>

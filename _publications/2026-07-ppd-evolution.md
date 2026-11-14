@@ -2,9 +2,9 @@
 title: "Modeling the Evolution of Protoplanetary Disks: Two Pathways from Gravitational Instability to MHD Wind-Driven Accretion"
 authors: "**Y. Ni**, W. Xu, X. Bai"
 authors_full: "**Yang Ni**, Wenrui Xu, Xue-Ning Bai"
-journal: "re-submitted to ApJ (minor revision)"
+journal: "Accepted by ApJ"
 year: 2026
-date: 2026-07-05                     # to-be-submitted; sorts to the top of the first-author list
+date: 2026-07-05
 is_first_author: true
 is_highlight: true                   # feature on the Research page
 arxiv_link: "https://arxiv.org/abs/2607.12007"

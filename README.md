@@ -48,7 +48,7 @@ Open <http://127.0.0.1:4000>. Edits to markdown / HTML / CSS reload automaticall
 │   │   ├── favicon.png      # site icon
 │   │   └── research/*.png   # Research-highlight figures
 │   └── pdf/CV_Yang.pdf      # the downloadable CV
-└── profilephoto.jpg         # full-resolution avatar master (excluded from the build)
+└── profilephoto.png         # full-resolution avatar master (excluded from the build)
 ```
 
 The site is one file — `index.html` — split into `<section>`s with the ids `#about`,

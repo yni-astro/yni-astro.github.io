@@ -16,6 +16,7 @@ author:
   position: PhD Candidate in Astronomy
   affiliation: Tsinghua University
   advisor: Prof. Xuening Bai
+  co_advisor: Prof. Hongping Deng
   orcid: "0000-0003-0794-1949"
   scholar: "https://scholar.google.com/citations?user=PLyojRoAAAAJ"
   ads: "Ni,+Y"   # used to build an ADS author-search link as the fallback
@@ -50,6 +51,7 @@ exclude:
   - README.md
   - PUBLISH.md
   - SETUP.md
+  - AGENTS.md         # local agent instructions; never published
   - profilephoto.jpg  # full-resolution avatar master (either extension); build uses assets/images/profile.jpg
   - profilephoto.png
   - cv                # CV LaTeX source; the site serves the compiled assets/pdf/CV_Yang.pdf
