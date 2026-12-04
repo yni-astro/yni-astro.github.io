@@ -1,14 +1,17 @@
 ---
-title: "Modeling the Evolution of Protoplanetary Disks: Two Pathways from Gravitational Instability to MHD Wind-Driven Accretion"
+title: "Modeling the Evolution of Protoplanetary Disks: Two Pathways from Gravitational Instability to MHD Wind-driven Accretion"
 authors: "**Y. Ni**, W. Xu, X. Bai"
 authors_full: "**Yang Ni**, Wenrui Xu, Xue-Ning Bai"
-journal: "Accepted by ApJ"
+journal: "ApJ"
+volume: "1013"
+pages: "50"
 year: 2026
-date: 2026-07-05
+date: 2026-07-05                     # sort key; kept at first appearance so the order matches the CV (ApJ online 2026-12-03)
 is_first_author: true
 is_highlight: true                   # feature on the Research page
 arxiv_link: "https://arxiv.org/abs/2607.12007"
-ads_link: "https://ui.adsabs.harvard.edu/abs/2026arXiv260712007N"
+ads_link: "https://ui.adsabs.harvard.edu/abs/2026arXiv260712007N"   # arXiv bibcode: ADS/SciX open the ApJ record once they index it
+doi_link: "https://doi.org/10.3847/1538-4357/aec1d3"
 highlight_image: /assets/images/research/2026-ppd-evolution.png
 excerpt: "A semi-2D (1+1D) model of global protoplanetary-disk evolution: the interplay of gravitational instability, MHD winds, and self-shadowing drives the transition from GI-dominated Class 0/I to wind-driven Class II disks."
 ---
